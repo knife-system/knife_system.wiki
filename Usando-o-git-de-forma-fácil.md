@@ -1,0 +1,1 @@
+Função desenvolvida para iniciantes, que estão começando a usar o git ou para pessoas que querem agilizar o processo de criar um novo projeto local do git.

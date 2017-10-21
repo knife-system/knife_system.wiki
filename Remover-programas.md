@@ -1,0 +1,1 @@
+Como o próprio nome já diz essa função serve para remover programas instalados, bastando apenas digitar o nome do pacote.

@@ -1,0 +1,1 @@
+Aqui você pode procurar por programas que não estejam instalado em sua máquina, e que estão presente no repositório da sua distro.
